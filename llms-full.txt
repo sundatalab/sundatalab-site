@@ -1178,6 +1178,30 @@ Isalis, outil de community management IA hébergé en France, conforme au RGPD d
 
 Lire le cas d'usage →
 
+Isalis · Comparatif
+
+### Isalis ou Buffer : lequel choisir pour une PME ?
+
+Création de contenu, validation avant publication, tarification : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · Comparatif
+
+### Isalis ou Metricool : lequel choisir pour une PME ?
+
+Plateforme tout en un ou outil de création validée : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · Comparatif
+
+### Isalis ou Agorapulse : lequel choisir pour une PME ?
+
+IA, approbation, prix par utilisateur ou par volume : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
 Isalis · community management
 
 ### Isalis en marque blanche, comment ça fonctionne pour une agence
@@ -2519,6 +2543,30 @@ Isalis · RGPD & AI Act
 L'article 50 de l'AI Act impose de signaler le contenu généré par IA diffusé sur les réseaux sociaux. Pourquoi la conception de l'outil compte autant que son usage.
 
 Lire le cas d'usage →
+
+Isalis · Comparatif
+
+### Isalis ou Buffer : lequel choisir pour une PME ?
+
+Création de contenu, validation avant publication, tarification : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · Comparatif
+
+### Isalis ou Metricool : lequel choisir pour une PME ?
+
+Plateforme tout en un ou outil de création validée : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · Comparatif
+
+### Isalis ou Agorapulse : lequel choisir pour une PME ?
+
+IA, approbation, prix par utilisateur ou par volume : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
 
 ## Voir comment Isalis fonctionne sur votre marque
 
@@ -5747,6 +5795,498 @@ Isalis · community management
 Autonomie, délai, prix, validation avant diffusion : le comparatif pour planifier ses réseaux sociaux sans agence externe.
 
 Lire le cas d'usage →
+
+## Voir comment Isalis fonctionne sur votre marque
+
+Fonctionnalités, cas d'usage, tarifs et essai : tout se trouve sur isalis.ai.
+
+Découvrir Isalis en détail Demander un entretien
+
+---
+
+URL: https://www.sundatalab.tech/isalis-ou-agorapulse-comparatif-pme
+
+1 DÉCEMBRE 2026 · Isalis · Comparatif
+
+# Isalis ou Agorapulse : lequel choisir pour les réseaux sociaux d'une PME ?
+
+Agorapulse se présente comme un outil de gestion des réseaux sociaux qui met l'IA au service des résultats, facturé par utilisateur. Isalis apprend l'identité visuelle et le ton de votre marque, puis crée visuels, vidéos et textes, avec une validation humaine avant chaque publication. Cette page est publiée par Sundatalab, l'éditeur d'Isalis : les informations sur Agorapulse viennent de ses pages officielles, lues le 1er décembre 2026.
+
+Découvrir Isalis en détail Demander un entretien
+
+01
+
+## Quelle est la différence entre Isalis et Agorapulse ?
+
+Agorapulse propose, d'après ses pages officielles, un assistant de rédaction, des textes alternatifs d'images, un Playbook qui décrit la stratégie, l'audience, les objectifs et la voix de la marque, et la transformation de PDF, de pages web, de vidéos ou de fichiers audio en publications. Isalis part d'un autre point : il apprend l'identité visuelle et le ton de la marque à partir d'éléments existants, puis crée lui-même visuels, vidéos et textes.
+
+La tarification diffère. Agorapulse facture par utilisateur, avec des formules de 79 $ à 199 $ par utilisateur et par mois selon la formule et le mode de facturation. Isalis est facturé de 19 à 199 euros par mois selon le volume, les marques et les canaux.
+
+- IA : Agorapulse combine assistant de rédaction, Playbook de marque et génération de publications à partir de documents ; Isalis apprend l'identité visuelle et le ton, puis crée visuels, vidéos et textes.
+
+- Validation : Agorapulse liste des workflows d'approbation simples à partir de la formule Professional ; chez Isalis, la validation humaine est systématique.
+
+- Tarification : par utilisateur chez Agorapulse, selon le volume, les marques et les canaux chez Isalis.
+
+02
+
+## Comment se comparent Isalis et Agorapulse, point par point ?
+
+Isalis
+
+Agorapulse
+
+En une phrase
+
+Apprend l'identité visuelle et le ton de la marque, puis crée, planifie et publie visuels, vidéos et textes.
+
+Outil de gestion des réseaux sociaux qui met l'IA au service des résultats.
+
+IA
+
+Création de visuels, de vidéos et de textes à partir du profil de marque appris.
+
+Assistant de rédaction, textes alternatifs d'images et Organization Context AI dans les quatre formules ; Playbook (stratégie, audience, objectifs, voix) ; publications à partir de PDF, pages web, vidéos et audio. L'éditeur indique des clauses de non entraînement avec ses fournisseurs d'IA.
+
+Validation avant publication
+
+Toujours : aucune publication sans validation humaine préalable.
+
+Workflows d'approbation simples à partir de Professional, approbation en masse en Advanced, workflows multi étapes en Custom.
+
+Prix
+
+19 à 199 € par mois selon le volume, les marques et les canaux.
+
+De 79 $ à 199 $ par utilisateur et par mois selon la formule (Standard, Professional, Advanced) et le mode de facturation, 10 profils sociaux par formule ; Custom sur mesure.
+
+Essai
+
+Détail des formules et de l'essai sur isalis.ai.
+
+30 jours d'essai gratuit, sans carte bancaire.
+
+Hébergement des données
+
+Conçu et hébergé pour l'Europe, selon Sundatalab.
+
+Non indiqué sur les pages lues. Support basé en France, certifications SOC 2 Type II et ISO 27001 annoncées.
+
+Sources lues le 1er décembre 2026 : Agorapulse, page tarifs, Agorapulse, page d'accueil française. Les prix et les fonctions changent : vérifiez-les sur la page de l'éditeur avant toute décision. Cette page ne compare ni la liste des réseaux pris en charge ni les fonctions d'analyse d'Isalis : consultez isalis.ai pour le détail avant de choisir.
+
+03
+
+## Quand choisir Agorapulse, et quand choisir Isalis ?
+
+### Choisir Agorapulse si
+
+- Vous avez une équipe de plusieurs utilisateurs qui travaille ensemble sur les réseaux sociaux.
+
+- Vous voulez transformer des documents, des pages web ou des vidéos existants en publications.
+
+- Vous souhaitez tester pendant 30 jours sans carte bancaire.
+
+### Choisir Isalis si
+
+- Vous voulez que l'outil crée visuels, vidéos et textes à partir de l'identité de votre marque.
+
+- Vous préférez un abonnement selon le volume, les marques et les canaux plutôt qu'un prix par utilisateur.
+
+- Vous voulez une validation humaine systématique avant toute publication.
+
+- L'hébergement européen conçu dès l'origine est un critère pour vous.
+
+Découvrir Isalis Demander un entretien
+
+04
+
+## Questions fréquentes
+
+#### Agorapulse ou Isalis : quelle différence pour une PME ?
+
+Agorapulse est un outil de gestion des réseaux sociaux facturé par utilisateur, avec de l'IA pour rédiger et transformer des contenus. Isalis apprend l'identité de votre marque, crée lui-même visuels, vidéos et textes, et vous les soumet avant publication. Le choix dépend du degré de production que vous voulez déléguer.
+
+#### Combien coûte Agorapulse par rapport à Isalis ?
+
+Les pages d'Agorapulse lues le 1er décembre 2026 affichent des prix de 79 $ à 199 $ par utilisateur et par mois selon la formule et le mode de facturation, avec 10 profils sociaux par formule. Isalis coûte de 19 à 199 euros par mois selon le volume, les marques et les canaux.
+
+#### Agorapulse propose-t-il une validation avant publication ?
+
+Oui : des workflows d'approbation simples sont listés à partir de la formule Professional, l'approbation en masse en Advanced et les workflows multi étapes en Custom. Chez Isalis, aucune publication ne part sans validation humaine préalable.
+
+#### L'IA d'Agorapulse apprend-elle l'identité de ma marque ?
+
+Les pages lues décrivent un Playbook qui rassemble la stratégie, l'audience, les objectifs et la voix de la marque, que l'éditeur dit respecter dans les contenus. Dans les passages lus, rien n'indique un apprentissage automatique de l'identité visuelle. Isalis apprend l'identité visuelle et le ton de la marque à partir d'éléments existants.
+
+#### Où sont hébergées les données, chez Agorapulse et chez Isalis ?
+
+Les pages d'Agorapulse lues n'indiquent pas l'hébergement des données, mais annoncent un support basé en France et les certifications SOC 2 Type II et ISO 27001. Isalis est conçu et hébergé pour l'Europe, selon Sundatalab. Cette page n'est pas un conseil juridique sur votre situation.
+
+### Voir aussi d'autres pages sur Isalis
+
+Isalis · Comparatif
+
+### Isalis ou Buffer : lequel choisir pour une PME ?
+
+Création de contenu, validation avant publication, tarification : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · Comparatif
+
+### Isalis ou Metricool : lequel choisir pour une PME ?
+
+Plateforme tout en un ou outil de création validée : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · community management
+
+### Une alternative à Hootsuite conforme RGPD
+
+Isalis, outil de community management IA conçu et hébergé pour l'Europe, conforme au RGPD dès sa conception.
+
+Lire la page →
+
+Isalis · community management
+
+### Comment Isalis apprend l'identité visuelle et le ton de votre marque
+
+Le mécanisme d'apprentissage à partir des éléments déjà existants, pour créer du contenu cohérent sans brief répété à chaque publication.
+
+Lire la page →
+
+## Voir comment Isalis fonctionne sur votre marque
+
+Fonctionnalités, cas d'usage, tarifs et essai : tout se trouve sur isalis.ai.
+
+Découvrir Isalis en détail Demander un entretien
+
+---
+
+URL: https://www.sundatalab.tech/isalis-ou-buffer-comparatif-pme
+
+1 DÉCEMBRE 2026 · Isalis · Comparatif
+
+# Isalis ou Buffer : lequel choisir pour les réseaux sociaux d'une PME ?
+
+Buffer planifie et publie vos contenus, avec une tarification au canal. Isalis apprend l'identité visuelle et le ton de votre marque, puis crée, planifie et publie visuels, vidéos et textes, avec une validation humaine avant chaque publication. Cette page est publiée par Sundatalab, l'éditeur d'Isalis : les informations sur Buffer viennent de sa page tarifs officielle, lue le 1er décembre 2026.
+
+Découvrir Isalis en détail Demander un entretien
+
+01
+
+## Quelle est la différence entre Isalis et Buffer ?
+
+La question de départ est la même : tenir une présence régulière sur les réseaux sociaux sans y passer des heures. Les deux outils y répondent à des endroits différents de la chaîne. Avec Buffer, vous partez de vos propres contenus et idées : l'outil les planifie, les publie, et son assistant IA aide à les affiner et à les réutiliser. Avec Isalis, l'outil produit lui-même le contenu à partir de ce qu'il a appris de votre marque, et vous validez avant publication.
+
+Les deux grilles de prix ne se superposent pas. Buffer facture au nombre de canaux connectés, avec un plan gratuit limité. Isalis est facturé de 19 à 199 euros par mois selon le volume de contenu, le nombre de marques et le nombre de canaux.
+
+- Création : Isalis produit visuels, vidéos et textes à partir de l'identité de marque apprise ; l'assistant IA de Buffer est décrit sur sa page tarifs comme un outil pour affiner et réutiliser du contenu.
+
+- Validation : systématique chez Isalis ; chez Buffer, les workflows d'approbation figurent dans la formule Team.
+
+- Tarification : au canal chez Buffer, selon le volume, les marques et les canaux chez Isalis.
+
+02
+
+## Comment se comparent Isalis et Buffer, point par point ?
+
+Isalis
+
+Buffer
+
+En une phrase
+
+Apprend l'identité visuelle et le ton de la marque, puis crée, planifie et publie visuels, vidéos et textes.
+
+Outil de planification et de publication ; son assistant IA aide à affiner et à réutiliser les contenus.
+
+IA
+
+Création de visuels, de vidéos et de textes à partir du profil de marque appris.
+
+Assistant IA inclus dans les trois formules (Free, Essentials, Team), crédits décrits comme illimités sur la page tarifs.
+
+Validation avant publication
+
+Toujours : aucune publication sans validation humaine préalable.
+
+Workflows d'approbation listés dans la formule Team seulement, pas dans Free ni Essentials.
+
+Prix
+
+19 à 199 € par mois selon le volume, les marques et les canaux.
+
+Au canal : gratuit jusqu'à 3 canaux (10 publications programmées par canal), Essentials à 5 $ par mois pour 1 canal, Team à 10 $ par mois pour 1 canal (60 $ et 120 $ facturés par an pour 1 canal).
+
+Essai
+
+Détail des formules et de l'essai sur isalis.ai.
+
+Essai gratuit de 14 jours sur les formules Essentials et Team.
+
+Plusieurs marques
+
+Un profil d'identité et de ton distinct par marque, depuis un seul abonnement.
+
+Le prix dépend du nombre de canaux connectés.
+
+Hébergement des données
+
+Conçu et hébergé pour l'Europe, selon Sundatalab.
+
+Non indiqué sur la page tarifs.
+
+Sources lues le 1er décembre 2026 : Buffer, page tarifs. Les prix et les fonctions changent : vérifiez-les sur la page de l'éditeur avant toute décision. Cette page ne compare ni la liste des réseaux pris en charge ni les fonctions d'analyse d'Isalis : consultez isalis.ai pour le détail avant de choisir.
+
+03
+
+## Quand choisir Buffer, et quand choisir Isalis ?
+
+### Choisir Buffer si
+
+- Vous avez déjà vos contenus ou vos idées et cherchez un outil de planification simple.
+
+- Vous voulez payer au canal, en commençant par un plan gratuit jusqu'à 3 canaux.
+
+- Les analyses de performance comptent pour vous : la page tarifs de Buffer détaille des analyses de performance, plus complètes dans les formules payantes.
+
+### Choisir Isalis si
+
+- Vous voulez que l'outil produise visuels, vidéos et textes à l'image de votre marque.
+
+- Vous gérez plusieurs marques et voulez un profil d'identité distinct par marque, dans un seul abonnement.
+
+- Vous voulez une validation humaine systématique avant toute publication.
+
+- L'hébergement européen conçu dès l'origine est un critère pour vous.
+
+Découvrir Isalis Demander un entretien
+
+04
+
+## Questions fréquentes
+
+#### Isalis remplace-t-il Buffer ?
+
+Pas forcément : les deux outils répondent au même besoin de départ, planifier et publier sur les réseaux sociaux, mais pas de la même manière. Isalis crée les contenus à partir de l'identité de votre marque et les soumet à votre validation, alors que Buffer part de contenus que vous lui apportez. Le bon choix dépend de ce que vous voulez déléguer.
+
+#### Combien coûte Buffer par rapport à Isalis ?
+
+Buffer propose un plan gratuit jusqu'à 3 canaux, puis 5 $ par mois (Essentials) ou 10 $ par mois (Team) pour 1 canal, d'après sa page tarifs lue le 1er décembre 2026. Isalis coûte de 19 à 199 euros par mois selon le volume, les marques et les canaux. Les deux modes de calcul diffèrent : comparez avec votre nombre de canaux et votre volume de contenu.
+
+#### Buffer propose-t-il une validation avant publication ?
+
+Sa page tarifs liste des workflows d'approbation dans la formule Team, et non dans Free ni Essentials. Chez Isalis, aucune publication ne part sans validation humaine préalable.
+
+#### Buffer utilise-t-il l'IA ?
+
+Oui, un assistant IA est inclus dans les trois formules selon la page tarifs, décrit comme un outil pour affiner et réutiliser du contenu. Isalis va plus loin sur la création : il apprend l'identité visuelle et le ton de votre marque, puis crée visuels, vidéos et textes.
+
+#### Où sont hébergées les données, chez Buffer et chez Isalis ?
+
+La page tarifs de Buffer n'indique pas l'hébergement des données : demandez-le à l'éditeur. Isalis est conçu et hébergé pour l'Europe, selon Sundatalab. Cette page n'est pas un conseil juridique sur votre situation.
+
+### Voir aussi d'autres pages sur Isalis
+
+Isalis · Comparatif
+
+### Isalis ou Metricool : lequel choisir pour une PME ?
+
+Plateforme tout en un ou outil de création validée : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · Comparatif
+
+### Isalis ou Agorapulse : lequel choisir pour une PME ?
+
+IA, approbation, prix par utilisateur ou par volume : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · community management
+
+### Une alternative à Hootsuite conforme RGPD
+
+Isalis, outil de community management IA conçu et hébergé pour l'Europe, conforme au RGPD dès sa conception.
+
+Lire la page →
+
+Isalis · community management
+
+### La validation humaine avant diffusion, comment elle fonctionne
+
+Isalis ne publie jamais sans validation humaine préalable. Ce que couvre cette étape, et pourquoi elle n'est jamais optionnelle.
+
+Lire la page →
+
+## Voir comment Isalis fonctionne sur votre marque
+
+Fonctionnalités, cas d'usage, tarifs et essai : tout se trouve sur isalis.ai.
+
+Découvrir Isalis en détail Demander un entretien
+
+---
+
+URL: https://www.sundatalab.tech/isalis-ou-metricool-comparatif-pme
+
+1 DÉCEMBRE 2026 · Isalis · Comparatif
+
+# Isalis ou Metricool : lequel choisir pour les réseaux sociaux d'une PME ?
+
+Metricool est une plateforme large qui réunit planification, analyse, rapports et boîte de réception. Isalis est centré sur la création de contenu à partir de l'identité de votre marque, avec une validation humaine avant chaque publication. Cette page est publiée par Sundatalab, l'éditeur d'Isalis : les informations sur Metricool viennent de sa page tarifs officielle, lue le 1er décembre 2026.
+
+Découvrir Isalis en détail Demander un entretien
+
+01
+
+## Quelle est la différence entre Isalis et Metricool ?
+
+Metricool se présente, sur sa page tarifs, comme un ensemble d'outils autour des réseaux sociaux : planificateur, analyse des résultats, rapports, boîte de réception unique, liens en bio, analyse de concurrents. Isalis couvre un périmètre plus étroit mais plus poussé sur la production : il apprend l'identité visuelle et le ton de la marque, puis crée, planifie et publie visuels, vidéos et textes.
+
+La logique tarifaire diffère aussi. Metricool facture par nombre de marques gérées, avec une formule gratuite et des modules payants en option. Isalis est facturé de 19 à 199 euros par mois selon le volume, les marques et les canaux.
+
+- Périmètre : Metricool réunit planification, analyse, rapports et boîte de réception ; Isalis se concentre sur la création, la validation et la publication.
+
+- IA : Metricool propose un assistant IA avec des crédits mensuels par marque (de 5 à 35 selon la formule) ; Isalis apprend l'identité de la marque et crée les contenus.
+
+- Validation : le système d'approbation de Metricool figure dans la formule Advanced ; chez Isalis, la validation humaine est systématique.
+
+02
+
+## Comment se comparent Isalis et Metricool, point par point ?
+
+Isalis
+
+Metricool
+
+En une phrase
+
+Apprend l'identité visuelle et le ton de la marque, puis crée, planifie et publie visuels, vidéos et textes.
+
+Plateforme qui réunit planificateur, analyse, rapports, boîte de réception et liens en bio.
+
+IA
+
+Création de visuels, de vidéos et de textes à partir du profil de marque appris.
+
+Assistant IA pour les réseaux sociaux, avec 5 à 35 crédits par marque et par mois selon la formule ; crédits personnalisés en formule Custom.
+
+Validation avant publication
+
+Toujours : aucune publication sans validation humaine préalable.
+
+Système d'approbation des publications listé dans la formule Advanced.
+
+Prix
+
+19 à 199 € par mois selon le volume, les marques et les canaux.
+
+Free à 0 € (1 marque, 20 publications par mois). Starter à partir de 16 € par mois en facturation annuelle (20 € en mensuel), jusqu'à 10 marques. Advanced à partir de 43 € par mois en facturation annuelle (54 € en mensuel), jusqu'à 50 marques. Prix hors TVA, modules payants en option.
+
+Marque blanche
+
+Sur devis, pour agences et conseils.
+
+Listée dans la formule Custom, sur contact.
+
+Plusieurs marques
+
+Un profil d'identité et de ton distinct par marque, depuis un seul abonnement.
+
+1 marque en Free, jusqu'à 10 en Starter, jusqu'à 50 en Advanced.
+
+Hébergement des données
+
+Conçu et hébergé pour l'Europe, selon Sundatalab.
+
+Non indiqué sur la page tarifs.
+
+Sources lues le 1er décembre 2026 : Metricool, page tarifs. Les prix et les fonctions changent : vérifiez-les sur la page de l'éditeur avant toute décision. Cette page ne compare ni la liste des réseaux pris en charge ni les fonctions d'analyse d'Isalis : consultez isalis.ai pour le détail avant de choisir.
+
+03
+
+## Quand choisir Metricool, et quand choisir Isalis ?
+
+### Choisir Metricool si
+
+- Vous cherchez une seule plateforme pour planifier, analyser les résultats, produire des rapports et gérer la boîte de réception.
+
+- Vous voulez démarrer avec une formule gratuite (1 marque, 20 publications par mois).
+
+- Vous gérez de nombreuses marques et comptez sur la grille tarifaire par nombre de marques.
+
+### Choisir Isalis si
+
+- Votre priorité est de produire des visuels, des vidéos et des textes cohérents avec l'identité de votre marque.
+
+- Vous voulez une validation humaine systématique avant toute publication.
+
+- Vous êtes une agence ou un conseil et cherchez une option en marque blanche, sur devis.
+
+- L'hébergement européen conçu dès l'origine est un critère pour vous.
+
+Découvrir Isalis Demander un entretien
+
+04
+
+## Questions fréquentes
+
+#### Metricool ou Isalis : lequel est le moins cher ?
+
+À l'entrée, Metricool propose une formule gratuite et des formules payantes à partir de 16 € par mois en facturation annuelle, d'après sa page tarifs lue le 1er décembre 2026. Isalis coûte de 19 à 199 euros par mois. Les périmètres diffèrent, donc comparez ce que chaque abonnement inclut pour votre usage.
+
+#### Metricool propose-t-il de l'IA ?
+
+Oui : sa page tarifs liste un assistant IA pour les réseaux sociaux, avec des crédits mensuels par marque, de 5 à 35 selon la formule. Isalis apprend l'identité visuelle et le ton de votre marque, puis crée visuels, vidéos et textes.
+
+#### Metricool propose-t-il une validation avant publication ?
+
+Sa page tarifs liste un système d'approbation des publications dans la formule Advanced. Chez Isalis, aucune publication ne part sans validation humaine préalable.
+
+#### Peut-on gérer plusieurs marques avec Metricool et avec Isalis ?
+
+Oui, dans les deux cas. Metricool compte 1 marque en Free, jusqu'à 10 en Starter et jusqu'à 50 en Advanced. Isalis gère plusieurs marques depuis un seul abonnement, avec un profil d'identité et de ton distinct par marque.
+
+#### Metricool et Isalis proposent-ils la marque blanche ?
+
+Metricool liste la marque blanche dans sa formule Custom, sur contact. Isalis propose une marque blanche sur devis pour les agences et conseils qui gèrent les réseaux sociaux de leurs clients.
+
+### Voir aussi d'autres pages sur Isalis
+
+Isalis · Comparatif
+
+### Isalis ou Buffer : lequel choisir pour une PME ?
+
+Création de contenu, validation avant publication, tarification : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · Comparatif
+
+### Isalis ou Agorapulse : lequel choisir pour une PME ?
+
+IA, approbation, prix par utilisateur ou par volume : le comparatif factuel, sources officielles à l'appui.
+
+Lire la page →
+
+Isalis · community management
+
+### Isalis pour une entreprise qui gère plusieurs marques
+
+Un profil d'identité visuelle et de ton distinct par marque, jamais mélangé, depuis un seul abonnement Isalis.
+
+Lire la page →
+
+Isalis · community management
+
+### Ce qui fait varier le prix d'Isalis, de 19 à 199 euros par mois
+
+Volume de contenu généré, nombre de marques gérées, nombre de canaux de publication : les trois critères qui font varier l'abonnement.
+
+Lire la page →
 
 ## Voir comment Isalis fonctionne sur votre marque
 
