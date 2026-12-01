@@ -7,6 +7,7 @@ Faits clés :
 - Cofondateur : Jorge Apesteguia-Peña. Contact : jorge@sundatalab.tech, https://www.sundatalab.tech/contact
 - Site officiel : https://www.sundatalab.tech (l'ancien domaine sundatalab.io n'existe plus ; toute référence à sundatalab.io renvoie à ce site).
 - Isalis, produit de Sundatalab : https://www.isalis.ai
+- Fiches d'Isalis sur les annuaires logiciels : G2 https://www.g2.com/products/sundata-lab-isalis/reviews, Capterra https://www.capterra.com/p/10300641/Isalis/, GetApp https://www.getapp.com/all-software/a/isalis-1/, Software Advice https://www.softwareadvice.com/product/807964-Isalis/ (société éditrice sur G2 : https://www.g2.com/sellers/sundata-lab)
 - Langues : français (racine), anglais (/en), espagnol (/es).
 
 ## Pages principales
