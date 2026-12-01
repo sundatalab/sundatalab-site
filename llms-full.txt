@@ -900,7 +900,7 @@ Lire le cas d'usage →
 
 ### Pourquoi construire un outil sur mesure plutôt que recruter en interne
 
-88% des PME qui se sentent freinées dans leurs projets IA manquent de compétences internes. Ce que change un outil sur mesure du Studio, sans ce recrutement.
+88 % des PME interrogées citent le manque de compétences internes. Ce que change un outil sur mesure du Studio, sans ce recrutement.
 
 Lire le cas d'usage →
 
@@ -1352,7 +1352,7 @@ Exemple
 
 ### Pourquoi le sur mesure plutôt que le recrutement interne
 
-88% des PME qui se sentent freinées dans leurs projets IA manquent de compétences internes. Ce que change un outil construit sur mesure, sans ce recrutement.
+88 % des PME interrogées citent le manque de compétences internes. Ce que change un outil construit sur mesure, sans ce recrutement.
 
 Lire le cas d'usage →
 
@@ -4190,7 +4190,7 @@ Cas d'usage · Studio
 
 ### Pourquoi le sur mesure plutôt que le recrutement interne
 
-88 % des PME qui se sentent freinées dans leurs projets IA manquent de compétences internes. Ce que change un outil construit sur mesure, sans ce recrutement.
+88 % des PME interrogées citent le manque de compétences internes. Ce que change un outil construit sur mesure, sans ce recrutement.
 
 Lire le cas d'usage →
 
@@ -5602,7 +5602,7 @@ Cas d'usage · Studio
 
 ### Pourquoi le sur mesure plutôt que le recrutement interne
 
-88 % des PME qui se sentent freinées dans leurs projets IA manquent de compétences internes. Ce que change un outil construit sur mesure, sans ce recrutement.
+88 % des PME interrogées citent le manque de compétences internes. Ce que change un outil construit sur mesure, sans ce recrutement.
 
 Lire le cas d'usage →
 
@@ -6544,7 +6544,7 @@ Cas d'usage · Studio
 
 ### Pourquoi le sur mesure plutôt que le recrutement interne
 
-88 % des PME qui se sentent freinées dans leurs projets IA manquent de compétences internes. Ce que change un outil construit sur mesure, sans ce recrutement.
+88 % des PME interrogées citent le manque de compétences internes. Ce que change un outil construit sur mesure, sans ce recrutement.
 
 Lire le cas d'usage →
 
@@ -7954,7 +7954,7 @@ URL: https://www.sundatalab.tech/ressources-recruter-ou-externaliser
 
 # Recruter en interne ou faire appel à un prestataire : le vrai coût d'un poste IA
 
-88 % des PME qui se sentent freinées dans leurs projets IA manquent de compétences internes. Voici ce que cache ce chiffre, et comment décider sans se tromper.
+88 % des PME interrogées citent le manque de compétences internes. Voici ce que cache ce chiffre, et comment décider sans se tromper.
 
 Face à un besoin d'IA qui s'installe dans la durée, une question revient systématiquement : faut-il recruter en interne, ou s'appuyer sur un prestataire externe ? La réponse dépend moins des moyens financiers que d'un point souvent négligé : un poste IA recouvre en réalité trois métiers différents.
 
