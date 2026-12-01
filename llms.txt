@@ -102,6 +102,9 @@ Faits clés :
 - [A tool that doesn't exist yet, built for your business.](https://www.sundatalab.tech/en/sur-mesure): We design and build an artificial intelligence tool tailored to your business, integrated with your existing systems, delivered in weeks at a fixed price.
 - [Know what you're allowed to do, before you invest.](https://www.sundatalab.tech/en/conformite): Diagnostic of your AI systems, compliance register, ongoing regulatory monitoring. Know what you're allowed to do before you invest.
 - [Sundatalab's AI Act diagnostic: what it covers, and its price](https://www.sundatalab.tech/en/diagnostic-ai-act-prix): Sundatalab's AI Act diagnostic costs between €5,000 and €10,000 (2 to 3 weeks): what's assessed, risk-classified and included in your compliance register.
+- [Isalis or Buffer: which one to choose for an SME's social media?](https://www.sundatalab.tech/en/isalis-ou-buffer-comparatif-pme): Isalis vs Buffer for an SME: content creation, approval before publishing, pricing. Factual comparison with official sources read in 2026.
+- [Isalis or Metricool: which one to choose for an SME's social media?](https://www.sundatalab.tech/en/isalis-ou-metricool-comparatif-pme): Isalis vs Metricool for an SME: scope, AI, approval before publishing, pricing. Factual comparison with official sources read in 2026.
+- [Isalis or Agorapulse: which one to choose for an SME's social media?](https://www.sundatalab.tech/en/isalis-ou-agorapulse-comparatif-pme): Isalis vs Agorapulse for an SME: AI, approval before publishing, per user or per volume pricing. Factual comparison, official sources read in 2026.
 - [GDPR and AI Act: What SMEs Need to Know in 2026](https://www.sundatalab.tech/en/ressources-rgpd-ai-act): The regulatory timeline of the European AI Act, the penalties involved, and what SMEs should check first to use AI without risk.
 
 ## Español
@@ -110,6 +113,9 @@ Faits clés :
 - [Una herramienta que todavía no existe, construida para su negocio.](https://www.sundatalab.tech/es/sur-mesure): Diseñamos una herramienta de inteligencia artificial adaptada a su actividad, integrada con sus medios existentes, entregada en semanas a precio fijo.
 - [Saber qué tiene derecho a hacer, antes de invertir.](https://www.sundatalab.tech/es/conformite): Diagnóstico de sus sistemas de IA, registro de cumplimiento, vigilancia normativa continua. Saber qué tiene derecho a hacer antes de invertir.
 - [El diagnóstico AI Act de Sundatalab: qué incluye y cuánto cuesta](https://www.sundatalab.tech/es/diagnostic-ai-act-prix): El diagnóstico AI Act de Sundatalab cuesta entre 5.000 y 10.000 € (2 a 3 semanas): qué se recensa, se clasifica por riesgo y se incluye en el registro.
+- [Isalis o Buffer: ¿cuál elegir para las redes sociales de una pyme?](https://www.sundatalab.tech/es/isalis-ou-buffer-comparatif-pme): Isalis o Buffer para una pyme: creación de contenido, validación antes de publicar, precios. Comparativa factual con fuentes oficiales leídas en 2026.
+- [Isalis o Metricool: ¿cuál elegir para las redes sociales de una pyme?](https://www.sundatalab.tech/es/isalis-ou-metricool-comparatif-pme): Isalis o Metricool para una pyme: alcance, IA, validación antes de publicar, precios. Comparativa factual con fuentes oficiales leídas en 2026.
+- [Isalis o Agorapulse: ¿cuál elegir para las redes sociales de una pyme?](https://www.sundatalab.tech/es/isalis-ou-agorapulse-comparatif-pme): Isalis o Agorapulse para una pyme: IA, validación antes de publicar, precio por usuario o por volumen. Comparativa factual, fuentes oficiales leídas en 2026.
 - [RGPD y AI Act: lo que una pyme debe saber en 2026](https://www.sundatalab.tech/es/ressources-rgpd-ai-act): El calendario normativo del AI Act europeo, las sanciones previstas y lo que una pyme debe verificar en primer lugar para utilizar la IA sin riesgo.
 
 ## Optional
