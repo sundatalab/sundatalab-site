@@ -202,12 +202,6 @@ Cible secondaire
 
 Moins de 10 personnes. Ce qui vous décide : essayer sans engagement, un résultat visible tout de suite. Isalis en libre-service, sans démarche commerciale imposée.
 
-Partenaire
-
-### Agences et conseils
-
-Vous accompagnez déjà des entreprises. Isalis en marque blanche vous permet de rester maître de la relation client, sans mettre en concurrence votre offre. Sur devis.
-
 07
 
 ## Les preuves
@@ -800,14 +794,6 @@ Entre 300 et 1 200 euros par mois, jamais imposée : ce que couvre la maintenanc
 
 Lire le cas d'usage →
 
-27 OCTOBRE 2026 · Isalis · Marque blanche
-
-### Isalis en marque blanche, comment ça fonctionne pour une agence
-
-Le même outil de création, planification et publication, proposé sous votre propre marque, sur devis, pour les agences qui gèrent plusieurs clients.
-
-Lire le cas d'usage →
-
 27 OCTOBRE 2026 · Isalis · Mécanisme
 
 ### Comment Isalis apprend l'identité visuelle et le ton de votre marque
@@ -1201,14 +1187,6 @@ Isalis · Comparatif
 IA, approbation, prix par utilisateur ou par volume : le comparatif factuel, sources officielles à l'appui.
 
 Lire la page →
-
-Isalis · community management
-
-### Isalis en marque blanche, comment ça fonctionne pour une agence
-
-Sur devis, pour les agences et conseils qui gèrent les réseaux sociaux de plusieurs clients sans que Sundatalab n'apparaisse auprès d'eux.
-
-Lire le cas d'usage →
 
 Isalis · community management
 
@@ -2500,12 +2478,6 @@ Isalis
 
 Apprend l'identité visuelle et le ton de votre marque, puis crée, planifie et publie visuels, vidéos et textes sur vos réseaux, avec validation humaine avant toute diffusion.
 
-Marque blanche
-
-sur devis
-
-Pour les agences et conseils qui gèrent les réseaux sociaux de leurs propres clients et veulent rester maîtres de la relation, sans dépendre d'un outil qui les met en concurrence avec leur fournisseur.
-
 Isalis est un outil fini, en exploitation chez Sundatalab avant d'être proposé en licence : il s'utilise seul, sans connexion obligatoire à un autre système de l'entreprise.
 
 Découvrir Isalis Demander un entretien
@@ -3738,12 +3710,6 @@ Isalis
 
 Apprend l'identité visuelle et le ton de votre marque, puis crée, planifie et publie visuels, vidéos et textes sur vos réseaux, avec validation humaine avant toute diffusion.
 
-Marque blanche
-
-sur devis
-
-Pour les agences et conseils qui gèrent les réseaux sociaux de leurs propres clients et veulent rester maîtres de la relation, sans dépendre d'un outil qui les met en concurrence avec leur fournisseur.
-
 Isalis est un outil fini, en exploitation chez Sundatalab avant d'être proposé en licence : il s'utilise seul, sans connexion obligatoire à un autre système de l'entreprise.
 
 Découvrir Isalis Demander un entretien
@@ -3768,10 +3734,6 @@ Oui. Isalis est conçu et hébergé pour l'Europe dès le premier jour, contrair
 
 Isalis est disponible en licence, de 19 à 199 euros par mois selon le volume, le nombre de marques et de canaux. Le détail des formules se trouve sur isalis.ai.
 
-#### Isalis est-il accessible aux agences qui gèrent les réseaux sociaux de plusieurs clients ?
-
-Oui, en marque blanche, sur devis, pour les agences et conseils qui veulent rester maîtres de la relation avec leurs propres clients plutôt que de dépendre d'un outil qui les mettrait en concurrence avec leur fournisseur.
-
 ### Voir aussi d'autres pages sur Isalis
 
 Isalis · Alternative à Hootsuite
@@ -3795,106 +3757,6 @@ Lire le cas d'usage →
 Fonctionnalités, cas d'usage, tarifs et essai : tout se trouve sur isalis.ai.
 
 Découvrir Isalis en détail Demander un entretien
-
----
-
-URL: https://www.sundatalab.tech/community-management-ia-marque-blanche-agences
-
-27 OCTOBRE 2026 · Isalis · Marque blanche
-
-# Isalis en marque blanche, comment ça fonctionne pour une agence
-
-Isalis existe aussi en marque blanche, sur devis, pour les agences et les conseils qui gèrent les réseaux sociaux de plusieurs clients : le même outil de création, planification et publication, mais proposé sous votre propre marque, sans que vos clients voient apparaître Sundatalab ou Isalis.
-
-Demander un devis marque blanche Découvrir Isalis en détail
-
-01
-
-## Pourquoi une agence hésite-t-elle à passer par un outil tiers ?
-
-La crainte la plus courante d'une agence ou d'un conseil est de dépendre d'un outil qui finisse par la mettre en concurrence avec son propre fournisseur, ou qui expose sa marque à ses clients finaux à la place de la sienne.
-
-La marque blanche d'Isalis répond directement à cette crainte : vous restez l'interlocuteur visible auprès de vos clients, Isalis reste invisible pour eux, et votre relation commerciale avec chaque client ne passe jamais par Sundatalab.
-
-Cette organisation reste compatible avec les recommandations de la CNIL, 6 bonnes pratiques pour respecter les données avant de confier, pour compte de tiers, des données personnelles à un outil de traitement.
-
-02
-
-## Comment fonctionne la marque blanche, concrètement ?
-
-- Isalis apprend l'identité visuelle et le ton de chaque marque cliente, exactement comme en usage direct, marque par marque.
-
-- L'outil crée, planifie et publie visuels, vidéos et textes pour chacun de vos clients, sous leur propre identité.
-
-- Chaque publication passe par une validation humaine avant diffusion, effectuée par votre équipe ou celle de votre client, selon l'organisation choisie.
-
-- Votre marque reste la seule visible dans la relation avec vos clients finaux : Isalis et Sundatalab n'apparaissent pas dans cette relation commerciale.
-
-03
-
-## À qui s'adresse cette offre ?
-
-Aux agences et aux conseils qui gèrent déjà les réseaux sociaux de plusieurs clients et veulent industrialiser cette production, sans recruter une équipe dédiée pour chaque client supplémentaire.
-
-L'abonnement Isalis standard, de 19 à 199 euros par mois selon volume, marques et canaux, reste la bonne option pour une entreprise qui gère ses propres réseaux directement, sans intermédiaire. La marque blanche est une offre distincte, pensée pour le cas où vous gérez les réseaux d'autres entreprises.
-
-Pour toute publication générée par IA et diffusée publiquement, qu'elle passe par vous ou par votre client final, le Règlement (UE) 2024/1689 (AI Act), EUR-Lex impose une obligation de transparence qui s'applique quel que soit l'intermédiaire.
-
-04
-
-## Questions fréquentes
-
-#### Qu'est-ce que la marque blanche pour Isalis ?
-
-C'est la possibilité, pour une agence ou un conseil, de proposer Isalis à ses propres clients sous sa marque, en restant l'interlocuteur visible, plutôt que de faire apparaître Sundatalab ou Isalis directement auprès de ces clients.
-
-#### Une agence perd-elle la relation avec son client en passant par Isalis ?
-
-Non, et c'est précisément le point de la marque blanche : l'agence reste maîtresse de la relation client. Isalis n'entre jamais en concurrence directe avec l'agence auprès de ses propres clients.
-
-#### Combien coûte la marque blanche ?
-
-Sur devis, selon le nombre de clients finaux, de marques et de canaux à couvrir. Ce tarif est distinct de l'abonnement Isalis standard, qui reste de 19 à 199 euros par mois pour un usage direct.
-
-#### Isalis en marque blanche fonctionne-t-il comme la version standard ?
-
-Oui, le même outil : apprentissage de l'identité visuelle et du ton de chaque marque cliente, création, planification et publication, avec validation humaine avant toute diffusion.
-
-#### À qui s'adresse la marque blanche d'Isalis ?
-
-Aux agences et aux conseils qui gèrent les réseaux sociaux de plusieurs clients et veulent industrialiser cette production sans recruter une équipe dédiée par client, tout en gardant leur propre marque visible.
-
-### Voir aussi d'autres pages sur Isalis
-
-Isalis · Mécanisme
-
-### Comment Isalis apprend l'identité visuelle et le ton de votre marque
-
-Le mécanisme central d'Isalis, qui vaut aussi bien pour un usage direct que pour une marque gérée en marque blanche pour un client d'agence.
-
-Lire le cas d'usage →
-
-Isalis · Validation humaine
-
-### La validation humaine avant diffusion, comment elle fonctionne chez Isalis
-
-Chaque contenu créé par Isalis, y compris en marque blanche, passe par une validation humaine avant toute publication effective.
-
-Lire le cas d'usage →
-
-Isalis · Sans community manager dédié
-
-### Isalis, l'outil pensé pour le dirigeant qui gère seul ses réseaux sociaux
-
-Un dirigeant sans community manager dédié peut continuer à publier régulièrement grâce à Isalis, avec validation humaine avant toute diffusion.
-
-Lire le cas d'usage →
-
-## Discuter d'un déploiement en marque blanche
-
-Nombre de clients finaux, marques, canaux à couvrir : parlons de votre organisation précise pour établir un devis adapté.
-
-Demander un devis marque blanche Découvrir Isalis en détail
 
 ---
 
@@ -3952,10 +3814,6 @@ Comparatif établi à partir du fonctionnement documenté d'Isalis, pas d'une gr
 
 Une entreprise qui possède elle-même plusieurs marques, enseignes ou lignes de produits, et qui gère directement leurs réseaux sociaux, sans intermédiaire : c'est le cas visé ici, couvert par l'abonnement Isalis standard.
 
-La marque blanche d'Isalis est un cas distinct, pensée pour une agence ou un conseil qui gère les réseaux sociaux de ses propres clients, sous sa propre marque, sur devis. Une entreprise multi-marques reste l'utilisatrice directe d'Isalis pour l'ensemble de ses marques ; une agence en marque blanche revend l'usage d'Isalis à des clients tiers sous son nom.
-
-Voir la marque blanche pour agences
-
 05
 
 ## Questions fréquentes
@@ -3972,10 +3830,6 @@ Non, un seul abonnement Isalis peut couvrir plusieurs marques. Le prix, de 19 à
 
 Oui. Chaque publication, pour chaque marque, passe par sa propre validation humaine avant diffusion, effectuée par la personne ou l'équipe responsable de cette marque dans l'entreprise.
 
-#### Quelle différence avec la marque blanche d'Isalis pour les agences ?
-
-La marque blanche s'adresse à une agence ou un conseil qui gère les réseaux sociaux de ses propres clients sous sa marque, sur devis. La gestion multi-marques décrite ici s'adresse à une entreprise qui possède elle-même plusieurs marques et les gère directement, dans le cadre de l'abonnement standard.
-
 #### Combien de marques Isalis peut-il gérer pour une même entreprise ?
 
 Le nombre de marques gérées fait partie des critères qui font varier le prix de l'abonnement, entre 19 et 199 euros par mois. Le document d'offre de Sundatalab ne fixe pas de plafond précis : le nombre exact adapté à votre cas se détermine en échange avec l'équipe.
@@ -3987,14 +3841,6 @@ Isalis · Mécanisme
 ### Comment Isalis apprend l'identité visuelle et le ton de votre marque
 
 Le mécanisme d'apprentissage à partir des éléments déjà existants, à la base de la gestion séparée de chaque marque chez Isalis.
-
-Lire le cas d'usage →
-
-Isalis · Marque blanche
-
-### Isalis en marque blanche, comment ça fonctionne pour une agence
-
-Le cas d'une agence qui gère les réseaux sociaux de plusieurs clients sous sa propre marque, à distinguer de l'entreprise qui gère ses propres marques.
 
 Lire le cas d'usage →
 
@@ -5504,14 +5350,6 @@ Une fois le contenu créé à partir de l'identité de marque apprise, chaque pu
 
 Lire le cas d'usage →
 
-Isalis · Marque blanche
-
-### Isalis en marque blanche, comment ça fonctionne pour une agence
-
-Le même apprentissage d'identité de marque, appliqué par une agence à chacun de ses clients, sous sa propre marque.
-
-Lire le cas d'usage →
-
 Isalis · Sans community manager dédié
 
 ### Isalis, l'outil pensé pour le dirigeant qui gère seul ses réseaux sociaux
@@ -5735,12 +5573,6 @@ Isalis
 19 à 199 € par mois selon volume, marques et canaux
 
 Apprend l'identité visuelle et le ton de votre marque, puis crée, planifie et publie visuels, vidéos et textes sur vos réseaux, avec validation humaine avant toute diffusion.
-
-Marque blanche
-
-sur devis
-
-Pour les agences et conseils qui gèrent les réseaux sociaux de leurs propres clients et veulent rester maîtres de la relation, sans dépendre d'un outil qui les met en concurrence avec leur fournisseur.
 
 Isalis est un outil fini, en exploitation chez Sundatalab avant d'être proposé en licence : il s'utilise seul, sans connexion obligatoire à un autre système de l'entreprise, et sans accompagnement commercial obligatoire pour une petite structure qui veut souscrire directement.
 
@@ -6345,12 +6177,6 @@ Isalis
 19 à 199 € par mois selon volume, marques et canaux
 
 Apprend l'identité visuelle et le ton de votre marque, puis crée, planifie et publie visuels, vidéos et textes sur vos réseaux, avec validation humaine avant toute diffusion.
-
-Marque blanche
-
-sur devis, grille séparée
-
-Pour les agences et conseils qui gèrent les réseaux sociaux de plusieurs clients et veulent rester maîtres de la relation, sans dépendre d'un outil qui les met en concurrence avec leur fournisseur.
 
 Isalis est un outil fini, en exploitation chez Sundatalab avant d'être proposé en licence : il s'utilise seul, sans connexion obligatoire à un autre système de l'entreprise, et sans accompagnement commercial obligatoire pour une petite structure qui veut souscrire directement.
 
@@ -7782,12 +7608,6 @@ Isalis
 
 Apprend l'identité visuelle et le ton de votre marque, puis crée, planifie et publie visuels, vidéos et textes sur vos réseaux, avec validation humaine avant toute diffusion.
 
-Marque blanche
-
-sur devis, grille séparée
-
-Pour les agences et conseils qui gèrent les réseaux sociaux de plusieurs clients et veulent rester maîtres de la relation, sans dépendre d'un outil qui les met en concurrence avec leur fournisseur.
-
 Isalis est un outil fini, en exploitation chez Sundatalab avant d'être proposé en licence : il s'utilise seul, sans connexion obligatoire à un autre système de l'entreprise, et sans accompagnement commercial obligatoire pour une petite structure qui veut souscrire directement.
 
 Découvrir Isalis Demander un entretien
@@ -7811,10 +7631,6 @@ Le détail des formules et des paliers se trouve sur isalis.ai, où le tarif est
 #### Le prix change-t-il si Isalis gère plusieurs marques ?
 
 Oui. Le nombre de marques gérées depuis un même abonnement est l'un des trois critères qui font varier le prix, puisque Isalis apprend et conserve séparément l'identité visuelle et le ton de chaque marque.
-
-#### La marque blanche pour les agences suit-elle la même grille tarifaire ?
-
-Non. La marque blanche, réservée aux agences et conseils qui gèrent les réseaux sociaux de plusieurs clients, est proposée sur devis, séparément de l'abonnement standard de 19 à 199 euros par mois.
 
 ### Voir aussi d'autres pages sur Isalis
 
@@ -8311,10 +8127,6 @@ Un document qui recense l'ensemble des systèmes d'IA utilisés par une entrepri
 ## Prestataire vs éditeur
 
 Un éditeur vend un logiciel identique à tous ses clients. Un prestataire qui construit du sur mesure conçoit un outil différent pour chaque entreprise, adapté à son métier précis.
-
-## Marque blanche
-
-Une offre qu'une agence ou un cabinet peut revendre à ses propres clients sous son propre nom, sans que le client final sache qui a construit l'outil en coulisses.
 
 Un mot manque à cette liste ?
 
