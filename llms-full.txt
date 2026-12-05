@@ -6186,12 +6186,6 @@ Prix
 
 Free à 0 € (1 marque, 20 publications par mois). Starter à partir de 16 € par mois en facturation annuelle (20 € en mensuel), jusqu'à 10 marques. Advanced à partir de 43 € par mois en facturation annuelle (54 € en mensuel), jusqu'à 50 marques. Prix hors TVA, modules payants en option.
 
-Marque blanche
-
-Sur devis, pour agences et conseils.
-
-Listée dans la formule Custom, sur contact.
-
 Plusieurs marques
 
 Un profil d'identité et de ton distinct par marque, depuis un seul abonnement.
@@ -6224,8 +6218,6 @@ Sources lues le 1er décembre 2026 : Metricool, page tarifs. Les prix et les fon
 
 - Vous voulez une validation humaine systématique avant toute publication.
 
-- Vous êtes une agence ou un conseil et cherchez une option en marque blanche, sur devis.
-
 - L'hébergement européen conçu dès l'origine est un critère pour vous.
 
 Découvrir Isalis Demander un entretien
@@ -6249,10 +6241,6 @@ Sa page tarifs liste un système d'approbation des publications dans la formule 
 #### Peut-on gérer plusieurs marques avec Metricool et avec Isalis ?
 
 Oui, dans les deux cas. Metricool compte 1 marque en Free, jusqu'à 10 en Starter et jusqu'à 50 en Advanced. Isalis gère plusieurs marques depuis un seul abonnement, avec un profil d'identité et de ton distinct par marque.
-
-#### Metricool et Isalis proposent-ils la marque blanche ?
-
-Metricool liste la marque blanche dans sa formule Custom, sur contact. Isalis propose une marque blanche sur devis pour les agences et conseils qui gèrent les réseaux sociaux de leurs clients.
 
 ### Voir aussi d'autres pages sur Isalis
 
