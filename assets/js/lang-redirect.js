@@ -68,18 +68,25 @@
     // optionnelle-pme). Le bandeau n'apparait desormais que si la page declare
     // sa version anglaise via <link rel="alternate" hreflang="en">, et le lien
     // pointe exactement vers cette URL.
-    var alt = document.querySelector('link[rel="alternate"][hreflang="en"]');
-    if (!alt || !alt.getAttribute("href")) return;
-    var enHref;
-    try {
-      var u = new URL(alt.getAttribute("href"), window.location.href);
-      enHref = u.pathname + window.location.search + window.location.hash;
-    } catch (e2) {
-      return;
+    // Complement du 07/12/2026 : le script est charge dans le <head> AVANT les
+    // balises hreflang ; la recherche se fait donc au DOMContentLoaded (dans
+    // showBanner), sinon la balise n'est jamais trouvee et le bandeau ne
+    // s'affiche plus, meme sur les pages qui ont une version anglaise.
+    function getEnHref() {
+      var alt = document.querySelector('link[rel="alternate"][hreflang="en"]');
+      if (!alt || !alt.getAttribute("href")) return null;
+      try {
+        var u = new URL(alt.getAttribute("href"), window.location.href);
+        return u.pathname + window.location.search + window.location.hash;
+      } catch (e2) {
+        return null;
+      }
     }
 
     function showBanner() {
       if (!document.body) return;
+      var enHref = getEnHref();
+      if (!enHref) return;
 
       var bar = document.createElement("div");
       bar.setAttribute("role", "region");
