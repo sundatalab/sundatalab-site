@@ -61,8 +61,22 @@
     }
     if (isFrench) return;
 
-    var file = path.substring(path.lastIndexOf("/") + 1) || "index.html";
-    var enHref = "/en/" + file + window.location.search + window.location.hash;
+    // Corrige le 07/12/2026 : l'URL anglaise etait fabriquee a partir du nom de
+    // fichier, y compris pour les ~46 pages francaises sans version anglaise,
+    // ce qui exposait aux robots des liens /en/<page> en 404 (rapport Search
+    // Console "No se ha encontrado (404)", ex. /en/maintenance-ia-sur-mesure-
+    // optionnelle-pme). Le bandeau n'apparait desormais que si la page declare
+    // sa version anglaise via <link rel="alternate" hreflang="en">, et le lien
+    // pointe exactement vers cette URL.
+    var alt = document.querySelector('link[rel="alternate"][hreflang="en"]');
+    if (!alt || !alt.getAttribute("href")) return;
+    var enHref;
+    try {
+      var u = new URL(alt.getAttribute("href"), window.location.href);
+      enHref = u.pathname + window.location.search + window.location.hash;
+    } catch (e2) {
+      return;
+    }
 
     function showBanner() {
       if (!document.body) return;
