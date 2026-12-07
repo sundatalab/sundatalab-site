@@ -1,6 +1,6 @@
 # Sundatalab: contenu intégral (français)
 
-> Texte des pages publiques de https://www.sundatalab.tech, généré le 1er décembre 2026. Chaque section reprend une page, avec son adresse.
+> Texte des pages publiques de https://www.sundatalab.tech, généré le 7 décembre 2026. Chaque section reprend une page, avec son adresse.
 
 ---
 
@@ -561,6 +561,14 @@ Blog
 # Cas d'usage et repères, pas de billets d'humeur.
 
 Chaque page ici part d'un cas d'usage réel du Studio, d'Isalis ou de la conformité RGPD et AI Act déjà documenté chez Sundatalab. Aucun chiffre ni exemple client inventé : ce qui n'est pas encore vérifié est renvoyé à l'audit plutôt qu'affirmé.
+
+7 DÉCEMBRE 2026 · Cas d'usage · Conformité
+
+### Pourquoi un registre de conformité IA ne reste jamais figé
+
+Nouveaux outils, règlement qui change, effectifs : ce qui impose de mettre à jour son registre de conformité IA, et à quelle fréquence.
+
+Lire le cas d'usage →
 
 1 DÉCEMBRE 2026 · Cas d'usage · Conformité
 
@@ -1827,6 +1835,14 @@ Conformité RGPD & AI Act
 ### Diagnostic AI Act gratuit : ce qu'il ne recense pas
 
 Un diagnostic AI Act gratuit donne une première indication, mais ne remplace pas un audit facturé : recensement réel, registre exploitable et plan d'action.
+
+Lire le cas d'usage →
+
+Conformité RGPD & AI Act
+
+### Pourquoi un registre de conformité IA ne reste jamais figé
+
+Nouveaux outils adoptés, règlement qui évolue, effectifs : ce qui impose concrètement une mise à jour, et à quelle fréquence.
 
 Lire le cas d'usage →
 
@@ -6507,6 +6523,138 @@ Lire le cas d'usage →
 Audit, construction et maintenance se vendent séparément. Un audit facturé (3 000 à 8 000 euros, 2 à 3 semaines) identifie les tâches automatisables et chiffre le gain, même s'il conclut qu'il ne faut rien construire.
 
 Découvrir le Studio en détail Demander un audit
+
+---
+
+URL: https://www.sundatalab.tech/mettre-a-jour-registre-conformite-ia
+
+07 DÉCEMBRE 2026 · Conformité RGPD & AI Act
+
+# Pourquoi un registre de conformité IA ne reste jamais figé
+
+Un registre de conformité IA décrit une situation à un instant précis, pas un état permanent. Trois choses le rendent obsolète avec le temps : l'arrivée d'un nouveau système d'IA dans l'entreprise, un changement de rôle de l'entreprise vis-à-vis d'un système recensé, et l'évolution du règlement lui-même, comme le report de calendrier décidé par l'omnibus entré en vigueur le 27 juillet 2026. Voici ce qui déclenche concrètement une mise à jour.
+
+Demander un diagnostic Voir la veille réglementaire
+
+01
+
+## Pourquoi un registre de conformité IA n'est-il jamais un document figé ?
+
+Un registre de conformité IA fige une photographie des systèmes d'IA utilisés par une entreprise à la date où le diagnostic a été mené. Cette photographie reste exacte tant que rien ne change autour d'elle. Or trois choses changent en continu : les outils que les équipes adoptent, le rôle que l'entreprise joue vis-à-vis de chaque système, et le texte réglementaire lui-même, qui a déjà été modifié une fois depuis l'entrée en vigueur du règlement européen sur l'IA.
+
+Un registre non mis à jour continue d'exister, mais il décrit une situation révolue. Un contrôle ou une question d'un partenaire porterait alors sur des systèmes absents du document, ou sur des obligations déjà remplacées par une version plus récente du texte. Ce que contient précisément le registre livré après un diagnostic reste la référence pour comprendre sa structure de départ.
+
+02
+
+## Quels événements rendent un registre de conformité obsolète ?
+
+Cinq événements déclenchent concrètement le besoin de mettre à jour un registre de conformité IA, par ordre de fréquence probable dans une entreprise de taille moyenne.
+
+- L'adoption d'un nouveau système d'IA par une équipe, qu'il s'agisse d'un outil dédié ou d'une fonctionnalité IA ajoutée à un logiciel déjà utilisé.
+
+- Un changement de rôle de l'entreprise vis-à-vis d'un système déjà recensé, par exemple si elle se met à personnaliser ou à revendre un outil qu'elle utilisait jusque là seulement en interne.
+
+- Une évolution du texte réglementaire lui-même, comme le règlement omnibus (UE) 2026/1744, entré en vigueur le 27 juillet 2026, qui a reporté les échéances de plusieurs obligations à haut risque.
+
+- Un changement d'effectif ou de chiffre d'affaires qui modifie le statut de l'entreprise au regard des seuils réglementaires applicables.
+
+- Un système déjà recensé change de fournisseur ou de version, ce qui peut modifier son niveau de risque réel sans que l'usage change en apparence.
+
+03
+
+## Le règlement européen change-t-il lui-même après son entrée en vigueur ?
+
+Oui, et c'est arrivé une fois depuis l'entrée en vigueur du règlement (UE) 2024/1689 : le règlement omnibus (UE) 2026/1744, entré en vigueur le 27 juillet 2026, a reporté deux échéances majeures. Un registre rédigé avant cette date et jamais revu continuerait de mentionner des échéances qui ne sont plus celles en vigueur.
+
+Type de changement Exemple concret Fréquence probable
+
+Nouveau système d'IA adopté Une fonctionnalité de génération d'image intégrée à un logiciel de facturation déjà utilisé par l'équipe commerciale Peut survenir à tout moment
+
+Évolution du texte réglementaire L'omnibus (UE) 2026/1744 a reporté au 2 décembre 2027 les règles de l'annexe III et au 2 août 2028 celles de l'annexe I Rare mais à fort impact
+
+Changement de rôle de l'entreprise L'entreprise personnalise un système tiers au point de devenir elle-même fournisseur au sens du règlement Dépend de l'activité
+
+04
+
+## La formation du personnel à l'IA doit-elle, elle aussi, être revue dans le temps ?
+
+Oui. L'article 4 du règlement européen sur l'IA impose aux fournisseurs et aux déployeurs de systèmes d'IA de prendre des mesures pour développer la culture IA de leurs équipes, et ne fixe pas un format ou une certification uniques. C'est une obligation de moyens, pensée pour s'adapter au profil des personnes concernées, à leur formation initiale et au contexte d'usage du système, pas un document à produire une seule fois.
+
+Concrètement, l'arrivée d'un nouveau collaborateur qui utilisera un système recensé, ou l'adoption d'un nouvel outil par une équipe déjà formée, rouvre cette obligation. Les obligations de formation pour les déployeurs de systèmes à haut risque restent d'ailleurs explicitement maintenues par le Service Desk de la Commission européenne, y compris après l'assouplissement apporté par l'omnibus sur d'autres points, comme l'obligation d'un plan harmonisé de surveillance après mise sur le marché, rendue plus flexible sans être supprimée.
+
+05
+
+## À quelle fréquence mettre à jour son registre, et qui s'en charge ?
+
+Une mise à jour ponctuelle suffit dès qu'un des cinq événements ci-dessus survient ; en l'absence d'événement identifié, un point trimestriel permet de vérifier qu'aucun système n'a échappé au recensement. C'est précisément la logique de la veille réglementaire proposée par Sundatalab : 300 à 800 euros par mois pour maintenir le registre à jour, avec alertes sur les évolutions du texte et un point trimestriel, plutôt que de compter sur une remontée spontanée des équipes.
+
+Cette veille est une prestation indépendante, activable séparément du diagnostic initial. Une entreprise peut très bien garder son registre tel qu'il a été livré et le mettre à jour elle-même au fil de l'eau ; la veille existe pour les entreprises qui préfèrent déléguer ce suivi plutôt que de le porter en interne.
+
+06
+
+## Questions fréquentes
+
+#### Une mise à jour du registre de conformité IA oblige-t-elle à refaire tout le diagnostic ?
+
+Non. Le registre est structuré système par système, avec son niveau de risque et ses obligations propres : ajouter un nouvel outil d'IA ou corriger le rôle de l'entreprise sur un système existant consiste à compléter ou corriger une entrée, pas à reprendre l'ensemble du recensement.
+
+#### Qui doit signaler qu'un nouveau système d'IA a été adopté dans l'entreprise ?
+
+En pratique, c'est l'équipe qui adopte l'outil, ou le dirigeant qui en autorise l'achat. C'est précisément ce que la veille réglementaire mensuelle de Sundatalab est conçue pour rattraper, par un point trimestriel et des alertes, plutôt que de compter sur une remontée spontanée.
+
+#### Une mise à jour du registre coûte-t-elle aussi cher qu'un nouveau diagnostic complet ?
+
+Non. Le diagnostic initial, qui recense l'ensemble des systèmes et livre le registre, coûte de 5 000 à 10 000 euros sur 2 à 3 semaines. La veille réglementaire qui le tient à jour ensuite est une prestation distincte, à 300 à 800 euros par mois.
+
+#### Le report de calendrier décidé par l'omnibus dispense-t-il les PME de tenir leur registre à jour ?
+
+Non. Le règlement omnibus (UE) 2026/1744, entré en vigueur le 27 juillet 2026, reporte uniquement l'application des règles pour les systèmes à haut risque de l'annexe III (au 2 décembre 2027) et de l'annexe I (au 2 août 2028). Il ne modifie ni l'obligation de recenser ses systèmes d'IA, ni l'obligation de formation du personnel prévue par l'article 4, déjà en vigueur depuis février 2025.
+
+#### Cette page remplace-t-elle un avis juridique sur une situation précise ?
+
+Non. Cette page est informative et décrit une logique de mise à jour ; pour une situation précise, notamment en cas de contrôle, il est recommandé de consulter un avocat spécialisé.
+
+### Sources officielles
+
+- Commission européenne, cadre réglementaire de l'IA : calendrier d'application du règlement et dates de report introduites par l'omnibus entré en vigueur le 27 juillet 2026.
+
+- AI Act Service Desk, article 4 : obligation de littératie IA pour les fournisseurs et déployeurs de systèmes d'IA.
+
+- AI Act Service Desk, FAQ : maintien des obligations de formation pour les déployeurs de systèmes à haut risque, et assouplissement du plan de surveillance après mise sur le marché.
+
+Cette page décrit une logique de mise à jour d'une prestation Sundatalab ; elle ne remplace pas une lecture du texte réglementaire pour une situation précise. Cette page est informative et ne constitue pas un avis juridique.
+
+### Voir aussi d'autres repères conformité
+
+Conformité RGPD & AI Act
+
+### Ce que contient le registre de conformité livré après un diagnostic AI Act
+
+La structure de départ du registre, avant de voir ici pourquoi elle doit ensuite évoluer dans le temps.
+
+Lire le cas d'usage →
+
+Conformité RGPD & AI Act
+
+### La veille réglementaire AI Act, ce qui continue après le diagnostic
+
+Le détail de la prestation mensuelle qui prend en charge concrètement les mises à jour décrites ici.
+
+Lire le cas d'usage →
+
+Conformité RGPD & AI Act
+
+### Les trois paliers de sanction de l'AI Act, et le régime plus favorable pour les petites entreprises
+
+Ce qu'un registre tenu à jour permet justement d'éviter, avec le détail des montants encourus.
+
+Lire le cas d'usage →
+
+## Garder une longueur d'avance sur vos obligations, sans y penser chaque mois
+
+Un premier échange pour comprendre votre situation et vous confirmer le prix exact du diagnostic ou de la veille avant tout engagement.
+
+Demander un diagnostic Voir la conformité en détail
 
 ---
 
