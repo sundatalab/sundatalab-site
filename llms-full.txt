@@ -1,6 +1,6 @@
 # Sundatalab: contenu intégral (français)
 
-> Texte des pages publiques de https://www.sundatalab.tech, généré le 7 décembre 2026. Chaque section reprend une page, avec son adresse.
+> Texte des pages publiques de https://www.sundatalab.tech, généré le 14 décembre 2026. Chaque section reprend une page, avec son adresse.
 
 ---
 
@@ -561,6 +561,14 @@ Blog
 # Cas d'usage et repères, pas de billets d'humeur.
 
 Chaque page ici part d'un cas d'usage réel du Studio, d'Isalis ou de la conformité RGPD et AI Act déjà documenté chez Sundatalab. Aucun chiffre ni exemple client inventé : ce qui n'est pas encore vérifié est renvoyé à l'audit plutôt qu'affirmé.
+
+14 DÉCEMBRE 2026 · Cas d'usage · Conformité
+
+### Comment choisir son prestataire pour la conformité IA de votre entreprise
+
+Quatre familles d'acteurs, sept questions à poser avant de signer : de quoi arbitrer sans se tromper de besoin.
+
+Lire le cas d'usage →
 
 7 DÉCEMBRE 2026 · Cas d'usage · Conformité
 
@@ -1843,6 +1851,14 @@ Conformité RGPD & AI Act
 ### Pourquoi un registre de conformité IA ne reste jamais figé
 
 Nouveaux outils adoptés, règlement qui évolue, effectifs : ce qui impose concrètement une mise à jour, et à quelle fréquence.
+
+Lire le cas d'usage →
+
+Conformité RGPD & AI Act
+
+### Comment choisir son prestataire de conformité IA
+
+Quatre familles d'acteurs, sept questions à poser avant de signer, pour arbitrer sans se tromper de besoin.
 
 Lire le cas d'usage →
 
@@ -3395,6 +3411,142 @@ Lire le cas d'usage →
 Nous regardons vos données d'exploitation et vos rapports actuels, nous chiffrons ce que l'automatisation rapporterait, et nous vous disons s'il faut construire, ou non.
 
 Demander un audit Voir les autres cas d'usage du Studio
+
+---
+
+URL: https://www.sundatalab.tech/choisir-prestataire-conformite-ia-pme
+
+14 DÉCEMBRE 2026 · Conformité RGPD & AI Act
+
+# Comment choisir son prestataire pour la conformité IA de votre entreprise
+
+Choisir un prestataire de conformité IA revient à vérifier trois choses avant de signer : sait-il distinguer, pour chaque système recensé, si votre entreprise agit comme fournisseur ou comme déployeur au sens du règlement européen sur l'IA ; livre-t-il un registre réellement exploitable plutôt qu'un rapport descriptif ; et combine-t-il une compétence réglementaire avec une compréhension technique réelle des outils d'IA recensés. Voici les questions précises pour vérifier chacun des trois points, et les quatre familles d'acteurs entre lesquelles arbitrer.
+
+Demander un diagnostic Voir la conformité en détail
+
+01
+
+## Qui propose aujourd'hui un accompagnement à la conformité IA pour une entreprise ?
+
+Le marché de la conformité IA pour les entreprises de taille moyenne rassemble quatre familles d'acteurs assez différentes, rarement comparées entre elles alors qu'elles répondent à des besoins distincts. La première est l'outil en libre-service : un formulaire ou un questionnaire en ligne qui génère un premier diagnostic automatisé, sans intervention humaine. La deuxième est le cabinet spécialisé en cybersécurité ou en conformité, qui mène un audit accompagné mais reste centré sur le respect du texte, sans nécessairement construire l'outil correctif si un système doit être remplacé.
+
+La troisième famille est l'avocat spécialisé en droit du numérique, facturé le plus souvent à l'heure, pertinent pour trancher une question juridique précise mais rarement structuré pour recenser l'ensemble des systèmes d'IA d'une entreprise. La quatrième est la plateforme de gouvernance IA à vocation internationale, pensée pour des organisations disposant déjà d'une direction informatique et d'un budget que la plupart des entreprises de 10 à 250 salariés n'ont pas. Comprendre à quelle famille appartient un prestataire avant le premier échange évite de comparer deux offres qui ne répondent pas au même besoin.
+
+02
+
+## Quelles questions poser avant de signer avec un prestataire de conformité IA ?
+
+Sept questions suffisent, posées dans cet ordre, pour écarter rapidement un prestataire mal adapté à la situation d'une entreprise.
+
+- Le diagnostic distingue-t-il mon rôle de fournisseur ou de déployeur, système par système ? Une entreprise qui personnalise ou revend un outil qu'elle utilisait jusque là en interne change de statut réglementaire sur ce système précis.
+
+- Le livrable est-il un registre exploitable, avec niveau de risque par système, ou un rapport descriptif ? Un rapport qui se contente de lister des constats sans classement par risque ne permet pas de prioriser les actions correctives.
+
+- Le prix est-il annoncé avant le premier échange ? Un prestataire qui ne communique son tarif qu'après un appel de qualification commerciale laisse peu de visibilité pour comparer plusieurs offres.
+
+- Qui suit l'évolution du texte réglementaire après la livraison du registre ? Le règlement européen sur l'IA a déjà été modifié une fois depuis son entrée en vigueur ; un registre non suivi devient obsolète.
+
+- L'équipe qui mène le diagnostic a-t-elle une compétence technique réelle sur les systèmes d'IA, au-delà de la compétence juridique ? Recenser un système sans comprendre comment il traite les données expose à sous-évaluer son niveau de risque réel.
+
+- Le prestataire propose-t-il de construire l'outil correctif si le diagnostic révèle un système à remplacer, ou s'arrête-t-il au rapport ? Peu d'acteurs du marché réunissent les deux compétences, recenser et construire.
+
+- Le traitement des données du diagnostic lui-même respecte-t-il le RGPD, y compris si le prestataire utilise un outil d'IA pour produire le diagnostic ? La CNIL rappelle que le développement d'un système d'IA à partir de données personnelles reste soumis au RGPD, y compris pour qualifier le rôle de chaque partie prenante.
+
+03
+
+## Un outil de diagnostic en libre-service suffit-il, ou faut-il un accompagnement humain ?
+
+Un outil de diagnostic en libre-service répond correctement à une première question simple : l'entreprise est-elle probablement concernée par le règlement européen sur l'IA. Il ne recense pas l'ensemble des systèmes réellement utilisés par les équipes, dont une partie échappe souvent à la connaissance du dirigeant au moment où il remplit le formulaire. La comparaison détaillée entre cabinet d'accompagnement et outil en libre-service détaille les différences précises entre les deux approches.
+
+Un accompagnement humain devient nécessaire dès que l'entreprise a besoin d'un recensement réellement exhaustif, y compris des outils adoptés par les équipes sans validation centralisée, et d'un classement par risque qui engage sa responsabilité en cas de contrôle. Le diagnostic facturé entre 5 000 et 10 000 euros existe précisément pour couvrir ce besoin, plutôt qu'un simple questionnaire gratuit qui s'arrête à une première indication.
+
+04
+
+## Quelle est la différence entre les quatre familles d'acteurs de la conformité IA ?
+
+Chaque famille d'acteurs couvre bien un besoin précis et laisse un autre de côté. Ce tableau résume les forces et les limites de chacune, pour situer un prestataire avant de le contacter.
+
+Type d'acteur Ce qu'il couvre bien Sa limite principale
+
+Outil en libre-service Un premier repérage rapide, gratuit ou à très bas prix, pour savoir si l'entreprise est probablement concernée Ne recense pas les systèmes non déclarés par les équipes ; pas de classement par risque exploitable juridiquement
+
+Cabinet cybersécurité ou conformité Un audit accompagné, un registre structuré, une méthode éprouvée sur le respect du texte réglementaire Ne construit généralement pas l'outil correctif si un système recensé doit être remplacé
+
+Avocat spécialisé AI Act Trancher une question juridique précise, engager sa responsabilité professionnelle sur un avis donné Facturation horaire classique, rarement structuré pour un recensement complet de tous les systèmes
+
+Plateforme de gouvernance IA globale Une couverture complète pour une organisation internationale dotée d'une direction informatique Pensée pour un budget et une maturité IT hors de portée d'une entreprise de 10 à 250 salariés
+
+05
+
+## Pourquoi la double compétence technique et réglementaire change la réponse à ces questions ?
+
+Un prestataire qui combine la compétence technique et la compétence réglementaire répond différemment aux sept questions ci-dessus : il peut à la fois qualifier le rôle réglementaire d'un système et juger de sa complexité technique réelle, puis proposer de le remplacer si besoin plutôt que de s'arrêter à la remise d'un rapport. Cette double compétence est détaillée ici : peu d'acteurs du marché la réunissent, et aucun des quatre types d'acteurs décrits plus haut ne la propose par défaut.
+
+06
+
+## Questions fréquentes
+
+#### Faut-il forcément un cabinet d'accompagnement pour se mettre en conformité IA, ou un outil en ligne suffit-il ?
+
+Cela dépend du nombre de systèmes d'IA déjà utilisés dans l'entreprise et de la complexité de son activité. Un outil en libre-service convient pour un premier repérage rapide. Dès qu'il faut qualifier le rôle exact de l'entreprise (fournisseur ou déployeur) système par système, un accompagnement humain devient nécessaire pour livrer un registre réellement exploitable.
+
+#### Combien coûte un diagnostic mené par un prestataire externe de conformité IA ?
+
+Chez Sundatalab, un diagnostic complet (recensement des systèmes, classement par risque, registre et plan d'action) coûte entre 5 000 et 10 000 euros sur 2 à 3 semaines. Les prix varient selon les prestataires et le nombre de systèmes à recenser : toujours demander un chiffrage avant le premier échange plutôt qu'après un appel de qualification commerciale.
+
+#### Le choix du prestataire change-t-il si mon entreprise est aussi fournisseur de systèmes d'IA, pas seulement utilisatrice ?
+
+Oui. Le règlement européen sur l'IA impose des obligations différentes selon que l'entreprise est fournisseur ou déployeur d'un système. Un prestataire qui ne distingue pas ces deux rôles pour chaque système recensé risque de sous-évaluer les obligations d'une entreprise qui, par exemple, revend ou personnalise un outil qu'elle utilisait jusque là seulement en interne.
+
+#### Une proposition de simplification pour les PME va-t-elle bientôt changer les obligations à vérifier chez un prestataire ?
+
+La Commission européenne a mis en ligne une FAQ sur une proposition, non encore adoptée au moment de la rédaction, qui étendrait certaines modalités simplifiées déjà prévues pour les PME aux petites entreprises à moyenne capitalisation, par exemple une documentation technique allégée. Tant que cette proposition n'est pas adoptée, un prestataire sérieux doit continuer à appliquer les règles en vigueur, pas celles annoncées.
+
+#### Cette page remplace-t-elle un avis juridique pour choisir mon prestataire ?
+
+Non. Cette page donne une grille de questions à poser et ne constitue pas un avis juridique ; pour une situation précise, notamment en cas de doute sur le statut réglementaire de l'entreprise, il est recommandé de consulter un avocat spécialisé.
+
+### Sources officielles
+
+- AI Act Service Desk, FAQ de la Commission européenne : distinction fournisseur/déployeur, et proposition de simplification des obligations pour les PME et les petites entreprises à moyenne capitalisation (pas encore adoptée).
+
+- CNIL, fiches pratiques IA : application du RGPD au développement de systèmes d'IA, qualification du rôle de chaque partie prenante (responsable de traitement, responsable conjoint, sous-traitant).
+
+- Bpifrance Le Lab, communiqué du 4 juin 2025 : 43 % des dirigeants de PME et ETI ont défini une stratégie IA ; le manque de compétences, de formation ou d'expertise interne reste cité comme frein principal par une partie des répondants.
+
+Cette page décrit une grille de questions à poser à un prestataire de conformité IA ; elle ne remplace pas une lecture du texte réglementaire pour une situation précise. Cette page est informative et ne constitue pas un avis juridique.
+
+### Voir aussi d'autres repères conformité
+
+Conformité RGPD & AI Act
+
+### Cabinet d'accompagnement ou outil en libre-service ?
+
+Les vraies différences entre un auto diagnostic standardisé et un recensement complet des usages IA mené par des experts.
+
+Lire le cas d'usage →
+
+Conformité RGPD & AI Act
+
+### Le diagnostic AI Act : ce qu'il couvre, et son prix
+
+Entre 5 000 et 10 000 euros, 2 à 3 semaines : ce qui est recensé, classé par risque et inclus dans le registre.
+
+Lire le cas d'usage →
+
+Conformité RGPD & AI Act
+
+### Pourquoi le diagnostic Sundatalab combine technique et réglementaire
+
+Peu d'acteurs du marché de la conformité IA pour les entreprises réunissent les deux compétences, et aucun ne propose aussi de construire l'outil correctif.
+
+Lire le cas d'usage →
+
+## Un premier échange pour savoir où vous en êtes, avant de choisir qui que ce soit
+
+Jorge vous confirme le prix exact du diagnostic avant tout engagement, et vous dit franchement si un simple outil en libre-service suffirait à votre situation.
+
+Demander un diagnostic Voir la conformité en détail
 
 ---
 
