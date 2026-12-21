@@ -1,6 +1,6 @@
 # Sundatalab: contenu intégral (français)
 
-> Texte des pages publiques de https://www.sundatalab.tech, généré le 14 décembre 2026. Chaque section reprend une page, avec son adresse.
+> Texte des pages publiques de https://www.sundatalab.tech, généré le 21 décembre 2026. Chaque section reprend une page, avec son adresse.
 
 ---
 
@@ -561,6 +561,14 @@ Blog
 # Cas d'usage et repères, pas de billets d'humeur.
 
 Chaque page ici part d'un cas d'usage réel du Studio, d'Isalis ou de la conformité RGPD et AI Act déjà documenté chez Sundatalab. Aucun chiffre ni exemple client inventé : ce qui n'est pas encore vérifié est renvoyé à l'audit plutôt qu'affirmé.
+
+21 DÉCEMBRE 2026 · Cas d'usage · Isalis
+
+### Isalis avis : pourquoi Sundatalab utilise son propre outil avant de le vendre
+
+Avant de le proposer en licence, Sundatalab utilise Isalis chaque jour pour ses propres réseaux sociaux : la preuve d'usage la plus vérifiable.
+
+Lire le cas d'usage →
 
 14 DÉCEMBRE 2026 · Cas d'usage · Conformité
 
@@ -1257,6 +1265,14 @@ Isalis · community management
 ### Isalis n'est pas un agent conversationnel générique, c'est un outil de community management
 
 Pourquoi Sundatalab exclut l'agent conversationnel générique de son offre, et ce qu'Isalis fait réellement à la place.
+
+Lire le cas d'usage →
+
+Isalis · community management
+
+### Isalis avis : pourquoi Sundatalab utilise son propre outil avant de le vendre
+
+Avant de le proposer en licence, Sundatalab utilise Isalis chaque jour pour ses propres réseaux sociaux : la preuve d'usage la plus vérifiable.
 
 Lire le cas d'usage →
 
@@ -7609,6 +7625,120 @@ Lire le cas d'usage →
 Un audit facturé, qui chiffre le gain attendu avant toute décision de construire.
 
 Découvrir le Studio Demander un audit
+
+---
+
+URL: https://www.sundatalab.tech/pourquoi-sundatalab-utilise-isalis-en-interne
+
+21 DÉCEMBRE 2026 · Isalis · Confiance
+
+# Pourquoi Sundatalab utilise Isalis en interne avant de le vendre
+
+Isalis avis : avant de proposer Isalis en licence aux entreprises, Sundatalab l'utilise chaque jour pour gérer ses propres réseaux sociaux. Cette preuve d'usage interne, l'un des quatre engagements de la plateforme de marque de Sundatalab, permet à un dirigeant de vérifier la fiabilité de l'outil en rendez-vous plutôt que sur un argumentaire commercial.
+
+Découvrir Isalis en détail Demander un entretien
+
+01
+
+## Pourquoi Sundatalab utilise-t-elle Isalis pour ses propres réseaux sociaux ?
+
+Sundatalab applique un principe simple, utiliser ce que l'on vend, qui figure parmi les quatre valeurs de sa plateforme de marque : aucun outil ne doit être proposé à un client avant d'avoir tourné chez Sundatalab elle-même. Isalis gère depuis le départ les publications de Sundatalab sur ses propres réseaux sociaux, avant d'être proposé en licence aux entreprises.
+
+Cet usage interne n'est pas un argument marketing ajouté après coup : Isalis n'est pas né d'un plan produit, mais d'un besoin réel des fondateurs de Sundatalab, qui cherchaient à produire plus vite leurs propres contenus de marque sans recruter de community manager dédié. L'outil proposé en licence aujourd'hui est littéralement celui que Sundatalab continue d'utiliser (voir ce qu'Isalis fait concrètement).
+
+02
+
+## Isalis avis : que peut-on vérifier avant de s'abonner ?
+
+Isalis avis : la vérification la plus directe consiste à demander une démonstration en rendez-vous, où l'outil produit un contenu à partir de l'identité d'une marque réelle sous les yeux du dirigeant, plutôt que de se fier à une brochure ou à un argumentaire commercial. Quatre points concrets permettent de juger l'outil avant de s'engager :
+
+- Demander une démonstration en direct, sur une marque réelle, plutôt qu'une présentation figée en diapositives.
+
+- Observer que l'étape de validation humaine avant toute diffusion s'applique aussi à l'usage interne de Sundatalab, pas seulement aux clients.
+
+- Comparer le contenu généré à l'identité visuelle et au ton de la marque testée, pour juger la fidélité réelle de l'apprentissage.
+
+- Vérifier que l'abonnement, de 19 à 199 euros par mois selon le volume, le nombre de marques et de canaux, correspond au besoin réel de publication, sans engagement caché.
+
+03
+
+## Le manque de repères freine encore l'adoption de l'IA dans les PME françaises
+
+Le manque de repères concrets explique une grande partie de la prudence observée face aux outils IA : selon un livre blanc de Bpifrance Conseil publié en avril 2025, 88% des PME interrogées citent le manque d'expertise et de compétences internes comme principal obstacle à l'adoption de l'IA.
+
+Cette prudence recule néanmoins : d'après l'Insee Première n°2120 (juillet 2026), 18% des entreprises françaises de 10 salariés ou plus déclarent utiliser au moins une technologie d'intelligence artificielle en 2025, soit 8 points de plus qu'en 2024. Du côté des dirigeants, une étude Bpifrance publiée le 4 juin 2025 indique que 43% d'entre eux ont défini une stratégie IA, un chiffre en progression mais qui laisse encore une majorité sans cap formalisé. Dans ce contexte, voir un outil déjà en fonctionnement chez son propre éditeur, plutôt que sur un argumentaire, réduit une partie réelle de cette incertitude.
+
+04
+
+## Isalis en bref, l'outil que Sundatalab utilise elle-même
+
+Un outil déjà construit, déjà en exploitation, utilisable dès demain sans accompagnement obligatoire.
+
+Isalis
+
+19 à 199 € par mois selon volume, marques et canaux
+
+Apprend l'identité visuelle et le ton de votre marque, puis crée, planifie et publie visuels, vidéos et textes sur vos réseaux, avec validation humaine avant toute diffusion, chez nos clients comme chez Sundatalab.
+
+Isalis est un outil fini, en exploitation chez Sundatalab avant d'être proposé en licence : il s'utilise seul, sans connexion obligatoire à un autre système de l'entreprise, et sans accompagnement commercial obligatoire pour une petite structure qui veut souscrire directement (voir ce qui fait varier le prix de l'abonnement).
+
+Découvrir Isalis Demander un entretien
+
+05
+
+## Questions fréquentes
+
+#### Pourquoi Sundatalab utilise-t-elle Isalis pour gérer ses propres réseaux sociaux ?
+
+Parce qu'un des quatre engagements de la plateforme de marque de Sundatalab, utiliser ce que l'on vend, impose qu'aucun outil ne soit proposé à un client avant d'avoir tourné en interne chez Sundatalab elle-même. Isalis gère les publications de Sundatalab avant d'être proposé en licence aux entreprises.
+
+#### Isalis avis : comment vérifier la fiabilité de l'outil avant de s'abonner ?
+
+Le moyen le plus direct est de demander une démonstration en rendez-vous, où l'outil crée un contenu à partir de l'identité d'une marque réelle sous les yeux du dirigeant, plutôt que de se fier à un argumentaire commercial.
+
+#### Un éditeur qui utilise son propre outil est-il automatiquement plus fiable ?
+
+Pas automatiquement, mais cela change la nature de l'engagement : Sundatalab subit les mêmes conséquences qu'un client si l'outil a un défaut, puisqu'elle l'utilise au quotidien pour ses propres publications. C'est un usage vérifiable, pas seulement une promesse commerciale.
+
+#### Pourquoi autant de dirigeants de PME hésitent-ils encore à adopter un outil IA ?
+
+Selon un livre blanc de Bpifrance Conseil publié en avril 2025, 88% des PME interrogées citent le manque d'expertise et de compétences internes comme principal obstacle à l'adoption de l'IA, ce qui explique pourquoi voir un outil déjà en fonctionnement rassure davantage qu'une documentation technique.
+
+#### Isalis est-il un outil récent ou déjà éprouvé en usage réel ?
+
+Isalis n'est pas né d'un plan produit mais d'un besoin réel des fondateurs de Sundatalab, qui l'utilisaient en interne avant de le proposer en licence, à partir de 19 à 199 euros par mois selon le volume, le nombre de marques et de canaux gérés.
+
+### Voir aussi d'autres pages sur Isalis
+
+Isalis · community management
+
+### La validation humaine avant diffusion, comment elle fonctionne
+
+Isalis ne publie jamais sans validation humaine préalable. Ce que couvre cette étape, et pourquoi elle n'est jamais optionnelle, y compris en interne.
+
+Lire le cas d'usage →
+
+Isalis · community management
+
+### Isalis n'est pas un agent conversationnel générique, c'est un outil de community management
+
+Pourquoi Sundatalab exclut l'agent conversationnel générique de son offre, et ce qu'Isalis fait réellement à la place.
+
+Lire le cas d'usage →
+
+Isalis · community management
+
+### Ce qui fait varier le prix d'Isalis, de 19 à 199 euros par mois
+
+Volume de contenu généré, nombre de marques gérées, nombre de canaux de publication : les trois critères qui font varier l'abonnement.
+
+Lire le cas d'usage →
+
+## Voir Isalis fonctionner sur votre propre marque
+
+Fonctionnalités, cas d'usage, tarifs et essai : tout se trouve sur isalis.ai.
+
+Découvrir Isalis en détail Demander un entretien
 
 ---
 
